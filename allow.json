@@ -3,6 +3,7 @@
     {"name": "owner", "pcs": ["1B26-EC72-BB2C-507B"]},
     {"name": "청소", "pcs": ["D3ED-7AE5-755B-A1A7"]},
     {"name": "실바", "pcs": ["41AB-B191-9AB2-17F3", "7BF0-4712-D4EF-B510", "6A02-317D-A6DE-5FFC", "828F-2CFB-CE0A-3DDE", "1AB9-3F19-011A-B1EB", "B5A0-4DD9-B218-E3AB"]},
-    {"name": "싸르", "pcs": ["CD7B-2005-663C-67B3"]}
+    {"name": "싸르", "pcs": ["CD7B-2005-663C-67B3"]},
+    {"name": "쌀집", "pcs": ["18D5-0876-9325-E3C6"]}
   ]
 }
