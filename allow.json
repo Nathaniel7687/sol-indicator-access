@@ -1,5 +1,6 @@
 {
   "users": [
-    { "name": "owner", "pcs": ["1B26-EC72-BB2C-507B"] }
+    {"name": "owner", "pcs": ["1B26-EC72-BB2C-507B"]},
+    {"name": "청소", "pcs": ["D3ED-7AE5-755B-A1A7"]}
   ]
 }
